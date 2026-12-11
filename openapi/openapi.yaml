@@ -1,0 +1,65 @@
+openapi: 3.1.0
+info:
+  title: piui
+  description: |
+    Unified atomic and molecular UI component library for the Pi Broadcast Ecosystem (picontrol, piagent, pimatrix).
+
+    **This is a component library, not an HTTP API service.**
+
+    piui provides:
+    - Atomic UI components (basic building blocks)
+    - Molecular UI components (composite components)
+    - Layout components and utilities
+    - Component catalog and documentation
+    - TypeScript type definitions
+
+    All functionality is provided as an NPM package for direct component import and usage, not HTTP endpoints.
+  version: 0.1.0
+  contact:
+    name: Pi Ecosystem
+  x-pi-type: library
+  x-pi-kind: component-library
+  packageManager: pnpm@11.23.0
+
+paths: {}
+
+components:
+  info:
+    description: |
+      This service is a TypeScript component library for direct import and usage.
+
+      Exports:
+      - `.` - Main package export with core components
+      - `./atoms` - Atomic components
+      - `./molecules` - Molecular components
+      - `./layouts` - Layout components
+      - `./catalog` - Component catalog documentation
+
+      Installation:
+      ```bash
+      npm install @piecosystem/piui
+      ```
+
+      Usage:
+      ```typescript
+      import { Component } from '@piecosystem/piui';
+      import { AtomComponent } from '@piecosystem/piui/atoms';
+      import { MoleculeComponent } from '@piecosystem/piui/molecules';
+      import { LayoutComponent } from '@piecosystem/piui/layouts';
+      ```
+
+      Build:
+      - `npm run build` - Compile TypeScript and generate catalog
+      - `npm run build:ts` - TypeScript compilation only
+      - `npm run catalog` - Generate component catalog
+      - `npm run typecheck` - Type checking without compilation
+
+tags:
+  - name: Library
+    description: Component library
+  - name: Components
+    description: Atomic and molecular components
+  - name: Layouts
+    description: Layout utilities and components
+  - name: Catalog
+    description: Component documentation

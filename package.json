@@ -44,7 +44,8 @@
   "files": [
     "dist",
     "src",
-    "catalog.html"
+    "catalog.html",
+    "openapi"
   ],
   "pi": {
     "service": "piui",
